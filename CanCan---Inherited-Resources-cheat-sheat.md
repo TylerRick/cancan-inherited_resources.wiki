@@ -1,3 +1,10 @@
+# Methods
+
+CanCan | Inherited Resources
+------------ | -------------
+`load_resource_instance` | `resource`
+`load_collection` | `collection`
+
 # Parent resources
 
 **CanCan**:
