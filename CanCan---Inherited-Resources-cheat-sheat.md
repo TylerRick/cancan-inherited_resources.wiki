@@ -12,8 +12,8 @@ CanCan | Inherited Resources
 ------------ | -------------
 `load_resource_instance` (`ControllerResourceLoader`) | `resource`
 `load_collection` (`ControllerResourceLoader`) | `collection`
-`build_resource` (`ControllerResourceBuilder`) | ``
-`assign_attributes` (`ControllerResourceBuilder`) | ``
+`build_resource` (`ControllerResourceBuilder`) | `build_resource`
+`assign_attributes` (`ControllerResourceBuilder`) | `end_of_association_chain.send(method_for_build, *resource_params)`
 `find_resource` | `resource`?
 
 
